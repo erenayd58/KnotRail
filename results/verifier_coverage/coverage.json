@@ -1,0 +1,430 @@
+{
+ "kind": "offline verifier coverage (synthetic tables, no LLM)",
+ "universe_seeds": [
+  20261214,
+  20261215,
+  20261216,
+  20261217,
+  20261218,
+  20261219,
+  20261220,
+  20261221,
+  20261222,
+  20261223
+ ],
+ "companies": 300,
+ "definitions": {
+  "rule_fires": "share of samples where the rule failed (R1-R3, R5) or warned (R4)",
+  "reject": "a hard rule (R1, R2, R3, R5) failed",
+  "any_flag": "reject or R4 warning",
+  "harmful": "the transcribed value differs from the true value (|d| > 0.5) or the unit label is wrong"
+ },
+ "clean": {
+  "n": 10769,
+  "rule_fires": {
+   "R1": 0.0,
+   "R2": 0.0,
+   "R3": 0.0,
+   "R4": 0.0279,
+   "R5": 0.0
+  },
+  "reject": 0.0,
+  "any_flag": 0.0279,
+  "harmful": 0.0,
+  "harmful_missed_by_reject": 0.0,
+  "harmful_missed_by_any_flag": 0.0
+ },
+ "variants": {
+  "scale": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 1.0,
+    "R4": 1.0,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "scale",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "olcek_x1000",
+   "reference": {
+    "rule_fires": {
+     "R1": 1.0,
+     "R2": 0.0,
+     "R3": 0.5974,
+     "R4": 0.7647,
+     "R5": 0.0
+    },
+    "harmful": 0.8319,
+    "caught_any": 1.0,
+    "harmful_missed": 0.0
+   }
+  },
+  "unit_label": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 1.0,
+    "R2": 1.0,
+    "R3": 0.0,
+    "R4": 0.0279,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "unit_label",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "birim_etiketi",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 1.0,
+     "R3": 0.0001,
+     "R4": 0.0612,
+     "R5": 0.0
+    },
+    "harmful": 0.9998,
+    "caught_any": 1.0,
+    "harmful_missed": 0.0
+   }
+  },
+  "period_shift": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 0.9999,
+    "R2": 0.0,
+    "R3": 0.9999,
+    "R4": 0.0,
+    "R5": 0.0
+   },
+   "reject": 0.9999,
+   "any_flag": 0.9999,
+   "harmful": 0.9999,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "period_shift",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "donem_kaymasi",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 1.0,
+     "R3": 0.3379,
+     "R4": 0.0619,
+     "R5": 0.0
+    },
+    "harmful": 0.8123,
+    "caught_any": 1.0,
+    "harmful_missed": 0.0
+   }
+  },
+  "sign": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 1.0,
+    "R4": 0.9934,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "sign",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "isaret",
+   "reference": {
+    "rule_fires": {
+     "R1": 1.0,
+     "R2": 0.0,
+     "R3": 0.5847,
+     "R4": 0.7641,
+     "R5": 0.0
+    },
+    "harmful": 0.8303,
+    "caught_any": 1.0,
+    "harmful_missed": 0.0
+   }
+  },
+  "plausible_deviation": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 1.0,
+    "R4": 0.0291,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "plausible_deviation",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "makul_sapma",
+   "reference": {
+    "rule_fires": {
+     "R1": 1.0,
+     "R2": 0.0,
+     "R3": 0.3271,
+     "R4": 0.0612,
+     "R5": 0.0
+    },
+    "harmful": 0.8261,
+    "caught_any": 1.0,
+    "harmful_missed": 0.0
+   }
+  },
+  "similar_label": {
+   "n": 3600,
+   "rule_fires": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 1.0,
+    "R4": 0.1989,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "similar_label",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "benzer_etiket",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.1661,
+     "R4": 0.1211,
+     "R5": 0.0
+    },
+    "harmful": 0.9881,
+    "caught_any": 0.2762,
+    "harmful_missed": 0.7128
+   }
+  },
+  "similar_label_every_read": {
+   "n": 3600,
+   "rule_fires": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 1.0,
+    "R4": 0.1989,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "similar_label",
+   "persistence": "every_read",
+   "preserve_identities": false,
+   "reference_kind": "benzer_etiket",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.1661,
+     "R4": 0.1211,
+     "R5": 0.0
+    },
+    "harmful": 0.9881,
+    "caught_any": 0.2762,
+    "harmful_missed": 0.7128
+   }
+  },
+  "sibling_shift": {
+   "n": 2400,
+   "rule_fires": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 0.125,
+    "R4": 0.0042,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "sibling_shift",
+   "persistence": "first_read",
+   "preserve_identities": false,
+   "reference_kind": "kardes_kayma",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.0,
+     "R4": 0.0955,
+     "R5": 0.0
+    },
+    "harmful": 0.9999,
+    "caught_any": 0.0955,
+    "harmful_missed": 0.9044
+   }
+  },
+  "sibling_shift_every_read": {
+   "n": 2400,
+   "rule_fires": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.125,
+    "R4": 0.0033,
+    "R5": 0.0
+   },
+   "reject": 0.125,
+   "any_flag": 0.1279,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.875,
+   "harmful_missed_by_any_flag": 0.8721,
+   "fault_type": "sibling_shift",
+   "persistence": "every_read",
+   "preserve_identities": false,
+   "reference_kind": "kardes_kayma",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.0,
+     "R4": 0.0955,
+     "R5": 0.0
+    },
+    "harmful": 0.9999,
+    "caught_any": 0.0955,
+    "harmful_missed": 0.9044
+   }
+  },
+  "stale_restatement": {
+   "n": 622,
+   "rule_fires": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "R4": 0.1158,
+    "R5": 1.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 0.5498,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "stale_restatement",
+   "persistence": "every_read",
+   "preserve_identities": false,
+   "reference_kind": "eski_surum",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.7513,
+     "R4": 0.064,
+     "R5": 1.0
+    },
+    "harmful": 0.9992,
+    "caught_any": 1.0,
+    "harmful_missed": 0.0
+   }
+  },
+  "persistent_silent": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 1.0,
+    "R4": 0.0293,
+    "R5": 0.0
+   },
+   "reject": 1.0,
+   "any_flag": 1.0,
+   "harmful": 1.0,
+   "harmful_missed_by_reject": 0.0,
+   "harmful_missed_by_any_flag": 0.0,
+   "fault_type": "persistent_silent",
+   "persistence": "every_read",
+   "preserve_identities": false,
+   "reference_kind": "kalici_sessiz_arac",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.3264,
+     "R4": 0.0611,
+     "R5": 0.0
+    },
+    "harmful": 0.8219,
+    "caught_any": 0.3664,
+    "harmful_missed": 0.6197
+   }
+  },
+  "persistent_silent_identity_preserving": {
+   "n": 10769,
+   "rule_fires": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "R4": 0.0298,
+    "R5": 0.0
+   },
+   "reject": 0.0,
+   "any_flag": 0.0298,
+   "harmful": 0.9443,
+   "harmful_missed_by_reject": 0.9443,
+   "harmful_missed_by_any_flag": 0.9149,
+   "fault_type": "persistent_silent",
+   "persistence": "every_read",
+   "preserve_identities": true,
+   "reference_kind": "kalici_sessiz_arac",
+   "reference": {
+    "rule_fires": {
+     "R1": 0.0,
+     "R2": 0.0,
+     "R3": 0.3264,
+     "R4": 0.0611,
+     "R5": 0.0
+    },
+    "harmful": 0.8219,
+    "caught_any": 0.3664,
+    "harmful_missed": 0.6197
+   }
+  }
+ },
+ "reference_notes": {
+  "record_scope": "Reference: one check over a whole set of 14 records (any flag on any record counts). KnotRail: one fact record, the corrupted cell, checked on its own.",
+  "R1": "Reference: R1 compares against the true source unless the document is stale, the tool is persistently wrong, or the record is derived from note rows. KnotRail: R1 compares against the cited cell and a fresh re-read through the same tool, so it fires only when the fault does not recur on the re-read.",
+  "similar_label": "Reference: the agent also cites the wrong row, so the value matches its citation and R1 is silent. KnotRail injects the similar row's value into the requested row, so a first-read fault is caught by the re-read; the every-read variant is the closer analogue.",
+  "sibling_shift": "Reference: the record is derived (summed from note rows), so R1 does not apply; only R4 can see it. KnotRail: a first-read shift is caught by the re-read; the every-read variant (shift persists in the source) is the closer analogue.",
+  "R3_R4": "Reference R3 also checks inequality bounds (cash <= current assets, debt <= liabilities, non-negativity) and R4 also checks ratio bounds. KnotRail R3 checks only the accounting identities that contain the cited row; R4 checks the change factor against the comparative period (> 3x or < 1/3, or a sign change).",
+  "persistent_silent": "Reference: the value is off by 2-15 % and the totals are not adjusted, so identities break. KnotRail reports both that case and the identity-preserving case (totals recomputed), which no rule can see."
+ },
+ "reference_clean": {
+  "yanlis_alarm": {
+   "R1": 0.0,
+   "R2": 0.0,
+   "R3": 0.0,
+   "R4": 0.0609,
+   "R5": 0.0
+  },
+  "herhangi": 0.0609
+ },
+ "reference_source": "docs/research/nihai_paket/sim/fault_catalog_results.json"
+}

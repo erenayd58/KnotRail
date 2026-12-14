@@ -1,0 +1,248 @@
+{
+ "reps": 20,
+ "config": {
+  "seed": 20261214,
+  "per_stratum": 40,
+  "samples_per_branch": 4,
+  "verifier_queries": 2,
+  "gen_prompt_cap": 3500,
+  "gen_completion_cap": 1200,
+  "ver_prompt_cap": 2500,
+  "ver_completion_cap": 600,
+  "infra_retry_share": 0.1,
+  "limit_items": null,
+  "protocol": "v1",
+  "fresh_per_item": 4
+ },
+ "scenarios": {
+  "null_homogeneous": {
+   "params": {
+    "pi": 0.0,
+    "q": [
+     0.45,
+     0.45
+    ],
+    "stay": {
+     "same": [
+      0.45,
+      0.45
+     ],
+     "diverse": [
+      0.45,
+      0.45
+     ]
+    },
+    "attractor": {
+     "anchor": 0.8,
+     "fresh": 0.8,
+     "same": 0.8,
+     "diverse": 0.8
+    },
+    "abstain": 0.02,
+    "unparseable": 0.01,
+    "blind": 0.25,
+    "r": [
+     0.95,
+     0.55
+    ],
+    "f": [
+     0.08,
+     0.16
+    ],
+    "sigma": 0.5
+   },
+   "verdicts": {
+    "evidence_against_target_effect": 16,
+    "inconclusive": 4
+   },
+   "means": {
+    "S-F": 0.004120566132550167,
+    "S-D": 0.00442156227493244
+   },
+   "mean_wrong_anchors": 51.65
+  },
+  "difficulty_scattered_errors": {
+   "params": {
+    "pi": 0.35,
+    "q": [
+     0.25,
+     0.85
+    ],
+    "stay": {
+     "same": [
+      0.25,
+      0.85
+     ],
+     "diverse": [
+      0.25,
+      0.85
+     ]
+    },
+    "attractor": {
+     "anchor": 0.1,
+     "fresh": 0.1,
+     "same": 0.1,
+     "diverse": 0.1
+    },
+    "abstain": 0.02,
+    "unparseable": 0.01,
+    "blind": 0.25,
+    "r": [
+     0.95,
+     0.55
+    ],
+    "f": [
+     0.08,
+     0.16
+    ],
+    "sigma": 0.5
+   },
+   "verdicts": {
+    "evidence_against_target_effect": 20
+   },
+   "means": {
+    "S-F": 0.0029589033721937755,
+    "S-D": -0.00604982691900083
+   },
+   "mean_wrong_anchors": 53.1
+  },
+  "systematic_persistence": {
+   "params": {
+    "pi": 0.35,
+    "q": [
+     0.25,
+     0.85
+    ],
+    "stay": {
+     "same": [
+      0.25,
+      0.9
+     ],
+     "diverse": [
+      0.2,
+      0.35
+     ]
+    },
+    "attractor": {
+     "anchor": 0.8,
+     "fresh": 0.8,
+     "same": 0.9,
+     "diverse": 0.5
+    },
+    "abstain": 0.02,
+    "unparseable": 0.01,
+    "blind": 0.25,
+    "r": [
+     0.95,
+     0.55
+    ],
+    "f": [
+     0.08,
+     0.16
+    ],
+    "sigma": 0.5
+   },
+   "verdicts": {
+    "inconclusive": 20
+   },
+   "means": {
+    "S-F": 0.0682183065040545,
+    "S-D": 0.36466887001133175
+   },
+   "mean_wrong_anchors": 52.8
+  },
+  "anchoring_only": {
+   "params": {
+    "pi": 0.0,
+    "q": [
+     0.45,
+     0.45
+    ],
+    "stay": {
+     "same": [
+      0.9,
+      0.9
+     ],
+     "diverse": [
+      0.45,
+      0.45
+     ]
+    },
+    "attractor": {
+     "anchor": 0.8,
+     "fresh": 0.8,
+     "same": 0.98,
+     "diverse": 0.8
+    },
+    "abstain": 0.02,
+    "unparseable": 0.01,
+    "blind": 0.25,
+    "r": [
+     0.95,
+     0.55
+    ],
+    "f": [
+     0.08,
+     0.16
+    ],
+    "sigma": 0.5
+   },
+   "verdicts": {
+    "positive_screen": 11,
+    "inconclusive": 9
+   },
+   "means": {
+    "S-F": 0.4013419388954901,
+    "S-D": 0.4016429350378724
+   },
+   "mean_wrong_anchors": 51.65
+  },
+  "persistence_and_anchoring": {
+   "params": {
+    "pi": 0.35,
+    "q": [
+     0.25,
+     0.85
+    ],
+    "stay": {
+     "same": [
+      0.6,
+      0.95
+     ],
+     "diverse": [
+      0.2,
+      0.35
+     ]
+    },
+    "attractor": {
+     "anchor": 0.8,
+     "fresh": 0.6,
+     "same": 0.98,
+     "diverse": 0.4
+    },
+    "abstain": 0.02,
+    "unparseable": 0.01,
+    "blind": 0.25,
+    "r": [
+     0.95,
+     0.55
+    ],
+    "f": [
+     0.08,
+     0.16
+    ],
+    "sigma": 0.5
+   },
+   "verdicts": {
+    "positive_screen": 20
+   },
+   "means": {
+    "S-F": 0.30400441732928896,
+    "S-D": 0.5357788951874106
+   },
+   "mean_wrong_anchors": 52.8
+  }
+ },
+ "kind": "SIMULATION of the pilot pipeline; not evidence about any language model",
+ "note": "v1 protocol (S-F, S-D gate) on the five v2 simulation worlds, for comparison"
+}

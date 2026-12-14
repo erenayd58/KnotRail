@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+dist/
+build/
+*.egg-info/
+.env
+.env.*
+!.env.example
+# run artifacts (event stores, ledgers) are local by default
+runs/
+ledger/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+# zip archives are kept on disk; their extracted contents are tracked under docs/research
+docs/*.zip

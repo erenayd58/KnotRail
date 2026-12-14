@@ -1,0 +1,65 @@
+{
+  "version": "v2",
+  "supersedes": "docs/research/hesaplamalar/pilot_protocol.json (v1, kept unchanged)",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "rationale": "docs/research/PILOT_PROTOCOL_V2.md",
+  "purpose": "Screen (1) error persistence under independent resampling, with stratification by task type (item difficulty within a stratum is not separated), and (2) the benefit of context diversification after a rejection, separated from anchoring on the shown candidate. Not a full long-horizon policy benchmark.",
+  "items": 120,
+  "strata": {"row_selection": 40, "period_unit": 40, "multi_step_ratio_selection": 40},
+  "phase_A_all_items": {
+    "draws": "1 anchor + 4 fresh samples of the identical original prompt, for every item, drawn in one seeded shuffled order before any branch is planned",
+    "fresh_per_item": 4,
+    "verifier_queries_per_candidate": 2
+  },
+  "phase_B_oracle_wrong_anchor": {
+    "eligibility": "anchor has an error signature (not correct, not abstain, not unparseable)",
+    "branches": ["same_method_failed_candidate_generic_reject", "diverse_fixed_alternative_generic_reject"],
+    "samples_per_branch": 4,
+    "verifier_queries_per_candidate": 2,
+    "fresh_branch": "the 4 phase-A fresh draws of the item"
+  },
+  "oracle_visible_to_generator_or_verifier": false,
+  "cache_for_independent_samples": false,
+  "model": "openai/gpt-oss-120b",
+  "provider": "Google Vertex via OpenRouter, provider.only=[google-vertex], allow_fallbacks=false; served provider checked on every response",
+  "seed_for_item_generation_and_order": 20261214,
+  "smoke_runs": "use another item seed (e.g. 1) so that no test item is used",
+  "max_prompt_tokens_generator": 3500,
+  "max_billed_completion_tokens_generator": 1200,
+  "max_prompt_tokens_verifier": 2500,
+  "max_billed_completion_tokens_verifier": 600,
+  "planned_calls_max": 4680,
+  "infra_retry_calls_max": 468,
+  "total_calls_max": 5148,
+  "expected_calls_if_45pct_anchors_wrong": 3096,
+  "price_usd_per_million": {"input": 0.09, "output": 0.36, "source": "OpenRouter endpoint metadata for google-vertex/global, fetched 2026-12-14; billed cost matched in the 2-item integration check"},
+  "conditional_cost_ceiling_usd": 2.890836,
+  "paid_execution_authorized": false,
+  "endpoints": {
+    "difficulty": "per stratum: error rate over the 5 phase-A draws, items never/always wrong, intraclass correlation of errors across draws",
+    "E_error_persistence": "stratified (weights n_w n_c / (n_w + n_c)) difference in phase-A fresh error rate between items with a wrong anchor and items with a correct anchor; 0 under independent item-homogeneous errors at any difficulty",
+    "semantic_persistence": "R_F = share of fresh draws repeating the anchor's frozen signature (wrong-anchor items); concentration C_F = R_F / fresh error rate",
+    "A_anchoring": "R_S - R_F within item (two-sided; descriptive, not gated)",
+    "D_diversification": "R_S - R_D within item (one-sided)",
+    "error_no_harm": "error rate of D not above that of S (point estimate); D-S error difference reported with a two-sided interval"
+  },
+  "tests": {
+    "E": "stratified permutation test of anchor labels (10,000 permutations), one-sided alpha 0.025; stratified item bootstrap 95% interval",
+    "D": "one-sided paired t test of item means, alpha 0.025; two-sided 95% t interval and item bootstrap",
+    "A": "two-sided paired t test, reported only"
+  },
+  "minimum_wrong_anchors": 40,
+  "screening_effect_pp": 15,
+  "gate": {
+    "positive_screen": "E passes (p < 0.025 and estimate >= 15 pp, complete data) AND D passes (p < 0.025, mean >= 15 pp, no harm, complete pairs)",
+    "persistence_without_diversification_benefit": "E passes, D upper 95% bound < 15 pp",
+    "diversification_benefit_without_persistence": "D passes, E upper bootstrap bound < 15 pp",
+    "evidence_against_target_effects": "both upper bounds < 15 pp",
+    "inconclusive": "otherwise",
+    "insufficient_wrong_anchors": "fewer than 40 wrong anchors",
+    "note": "a positive screen does not identify the latent-state model"
+  },
+  "reported_separately_never_combined": ["accuracy", "error rate", "abstention", "unparseable", "verifier false acceptance and false rejection per branch", "within-candidate verifier correlation", "tokens and cost per branch and role"],
+  "missing_data": "Provider and parse failures logged separately; never replaced. Tests use complete items; bounds with missing samples set to least/most favourable values; a positive screen requires complete data. A hard budget stop leaves the branch plan unwritten until phase A is complete.",
+  "next_stage": "Only if justified: randomised sequential interventions for calibration, held-out task families, comparison with the history-independent policy on equal budgets, reporting false acceptance, accuracy, abstention and cost separately."
+}

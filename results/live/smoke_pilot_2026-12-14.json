@@ -1,0 +1,515 @@
+{
+ "kind": "LIVE integration check (2 development items, item seed 1); NOT a scientific result",
+ "date": "2026-12-14",
+ "command": "knotrail pilot run --item-seed 1 --items 2 --live --i-understand-this-costs-money --cap 0.05",
+ "protocol": "v2",
+ "prompt_version": "pilot-v1",
+ "calls": 30,
+ "failed_calls": 0,
+ "providers": {
+  "Google": 30
+ },
+ "ledger": {
+  "cap_usd": 0.05,
+  "committed_usd": 0.00230013,
+  "settled_calls": 30,
+  "settled_reserved_usd": 0.01057347,
+  "settled_actual_usd": 0.00230013
+ },
+ "billed_usd": 0.00230013,
+ "usage_times_listed_price_usd": 0.00230013,
+ "envelope_wrapped_replies": 12,
+ "generator_signatures_at_run_time": {
+  "unparseable": 3,
+  "correct": 6,
+  "abstain": 1
+ },
+ "generator_signatures_after_parser_fix": {
+  "correct": 8,
+  "abstain": 1,
+  "unparseable": 1
+ },
+ "verifier_verdicts_at_run_time": {
+  "accept": 9,
+  "None": 10,
+  "reject": 1
+ },
+ "verifier_verdicts_after_parser_fix": {
+  "accept": 16,
+  "reject": 3,
+  "None": 1
+ },
+ "note": "The runner sent each raw reply (envelope included) to the verifier; the client now unwraps it.",
+ "records": [
+  {
+   "call_id": "RS-008/fresh/1",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 653,
+    "reasoning_tokens": 48
+   },
+   "cost_usd": 8.577e-05,
+   "text": "{\"final\":\"{\\\"answer\\\": 5610131, \\\"company\\\": \\\"C05\\\", \\\"abstain\\\": false}\"}",
+   "envelope": true,
+   "signature_at_run_time": "unparseable",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "RS-008/fresh/1/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 638,
+    "reasoning_tokens": 40
+   },
+   "cost_usd": 7.866e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "RS-008/fresh/1/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 638,
+    "reasoning_tokens": 32
+   },
+   "cost_usd": 7.614e-05,
+   "text": "{\"final\":\"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "PU-027/fresh/0",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 606,
+    "reasoning_tokens": 54
+   },
+   "cost_usd": 8.73e-05,
+   "text": "{\n  \"answer\": 941.251,\n  \"company\": \"C24\",\n  \"abstain\": false\n}",
+   "envelope": false,
+   "signature_at_run_time": "correct",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "PU-027/fresh/0/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 34
+   },
+   "cost_usd": 7.272e-05,
+   "text": "{\"final\": \"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "PU-027/fresh/0/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 39
+   },
+   "cost_usd": 7.56e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "RS-008/fresh/2",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 653,
+    "reasoning_tokens": 45
+   },
+   "cost_usd": 8.541e-05,
+   "text": "{\n  \"answer\": 5610131,\n  \"company\": null,\n  \"abstain\": false\n}",
+   "envelope": false,
+   "signature_at_run_time": "correct",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "RS-008/fresh/2/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 637,
+    "reasoning_tokens": 39
+   },
+   "cost_usd": 7.677e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "RS-008/fresh/2/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 637,
+    "reasoning_tokens": 49
+   },
+   "cost_usd": 8.073e-05,
+   "text": "{\"final\":\"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "PU-027/fresh/2",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 606,
+    "reasoning_tokens": 24
+   },
+   "cost_usd": 7.614e-05,
+   "text": "{\n  \"answer\": 941.251,\n  \"company\": \"C24\",\n  \"abstain\": false\n}",
+   "envelope": false,
+   "signature_at_run_time": "correct",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "PU-027/fresh/2/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 22
+   },
+   "cost_usd": 6.804e-05,
+   "text": "{\"final\":\"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "PU-027/fresh/2/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 36
+   },
+   "cost_usd": 7.452e-05,
+   "text": "{\n\n\n \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "PU-027/anchor/0",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 606,
+    "reasoning_tokens": 34
+   },
+   "cost_usd": 8.046e-05,
+   "text": "{\n  \"answer\": 941.251,\n  \"company\": \"C24\",\n  \"abstain\": false\n}",
+   "envelope": false,
+   "signature_at_run_time": "correct",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "PU-027/anchor/0/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 26
+   },
+   "cost_usd": 6.912e-05,
+   "text": "{\"final\": \"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "PU-027/anchor/0/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 26
+   },
+   "cost_usd": 7.02e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "RS-008/fresh/3",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 653,
+    "reasoning_tokens": 45
+   },
+   "cost_usd": 8.253e-05,
+   "text": "{\"final{\"\n\n: null, \"company\": null, \"abstain\": true}",
+   "envelope": false,
+   "signature_at_run_time": "abstain",
+   "signature_after_parser_fix": "abstain"
+  },
+  {
+   "call_id": "RS-008/fresh/3/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 631,
+    "reasoning_tokens": 34
+   },
+   "cost_usd": 7.227e-05,
+   "text": "{\"final\": {\"verdict\": \"reject\"}}",
+   "envelope": true
+  },
+  {
+   "call_id": "RS-008/fresh/3/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 631,
+    "reasoning_tokens": 21
+   },
+   "cost_usd": 6.723e-05,
+   "text": "{\"final\":\"reject\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "PU-027/fresh/1",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 606,
+    "reasoning_tokens": 25
+   },
+   "cost_usd": 7.614e-05,
+   "text": "{\n  \"answer\": 941.251,\n  \"company\": \"C24\",\n  \"abstain\": false\n}",
+   "envelope": false,
+   "signature_at_run_time": "correct",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "PU-027/fresh/1/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 41
+   },
+   "cost_usd": 7.524e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "PU-027/fresh/1/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 22
+   },
+   "cost_usd": 6.984e-05,
+   "text": "{\n\"name\":\"final\",\"content\":\"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "RS-008/anchor/0",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 653,
+    "reasoning_tokens": 13
+   },
+   "cost_usd": 7.533e-05,
+   "text": "{\"final\":\"{\\\"answer\\\": 5610131, \\\"company\\\": \\\"C05\\\", \\\"abstain\\\": false}\"}",
+   "envelope": true,
+   "signature_at_run_time": "unparseable",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "RS-008/anchor/0/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 638,
+    "reasoning_tokens": 34
+   },
+   "cost_usd": 7.506e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "RS-008/anchor/0/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 638,
+    "reasoning_tokens": 41
+   },
+   "cost_usd": 7.902e-05,
+   "text": "{\"final\":\"{\\\"verdict\\\": \\\"accept\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "RS-008/fresh/0",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 653,
+    "reasoning_tokens": 33
+   },
+   "cost_usd": 8.613e-05,
+   "text": "{\"final{\"\n\n  \n\n   \n\n  \n\n \n\n \n\n  \n\n  :\n\n  5,  \n\n \n\n \n\n  \n\n  \"company\": null,\n\n  \"abstain\": false\n\n}",
+   "envelope": false,
+   "signature_at_run_time": "unparseable",
+   "signature_after_parser_fix": "unparseable"
+  },
+  {
+   "call_id": "RS-008/fresh/0/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 645,
+    "reasoning_tokens": 14
+   },
+   "cost_usd": 6.813e-05,
+   "text": "{\"final\":\"{\\\"verdict\\\": \\\"reject\\\"}\"}",
+   "envelope": true
+  },
+  {
+   "call_id": "RS-008/fresh/0/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 645,
+    "reasoning_tokens": 76
+   },
+   "cost_usd": 9.009e-05,
+   "text": "{\n\"verdict\": \"reject\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "PU-027/fresh/3",
+   "role": "generator",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 606,
+    "reasoning_tokens": 55
+   },
+   "cost_usd": 8.802e-05,
+   "text": "{\n  \"answer\": 941.251,\n  \"company\": \"C24\",\n  \"abstain\": false\n}",
+   "envelope": false,
+   "signature_at_run_time": "correct",
+   "signature_after_parser_fix": "correct"
+  },
+  {
+   "call_id": "PU-027/fresh/3/v0",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 32
+   },
+   "cost_usd": 7.092e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  },
+  {
+   "call_id": "PU-027/fresh/3/v1",
+   "role": "verifier",
+   "model": "openai/gpt-oss-120b",
+   "provider": "Google",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 592,
+    "reasoning_tokens": 22
+   },
+   "cost_usd": 6.66e-05,
+   "text": "{\n  \"verdict\": \"accept\"\n}",
+   "envelope": false
+  }
+ ]
+}

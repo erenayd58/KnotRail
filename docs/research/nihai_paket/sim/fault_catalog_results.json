@@ -1,0 +1,312 @@
+{
+ "seed": 7,
+ "n_per_kind": 20000,
+ "rules": [
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5"
+ ],
+ "kinds": {
+  "olcek_x1000": {
+   "kural": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 0.5974,
+    "R4": 0.7647,
+    "R5": 0.0
+   },
+   "zararli": 0.8319,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R1_yok": {
+     "yakalama": 0.7647,
+     "zararli_kacan": 0.2352
+    },
+    "R2_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R5_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.7647,
+     "zararli_kacan": 0.2352
+    }
+   }
+  },
+  "birim_etiketi": {
+   "kural": {
+    "R1": 0.0,
+    "R2": 1.0,
+    "R3": 0.0001,
+    "R4": 0.0612,
+    "R5": 0.0
+   },
+   "zararli": 0.9998,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R1_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R2_yok": {
+     "yakalama": 0.0612,
+     "zararli_kacan": 0.9386
+    },
+    "R5_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.0612,
+     "zararli_kacan": 0.9386
+    }
+   }
+  },
+  "donem_kaymasi": {
+   "kural": {
+    "R1": 0.0,
+    "R2": 1.0,
+    "R3": 0.3379,
+    "R4": 0.0619,
+    "R5": 0.0
+   },
+   "zararli": 0.8123,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R1_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R2_yok": {
+     "yakalama": 0.3793,
+     "zararli_kacan": 0.5947
+    },
+    "R5_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.3793,
+     "zararli_kacan": 0.5947
+    }
+   }
+  },
+  "isaret": {
+   "kural": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 0.5847,
+    "R4": 0.7641,
+    "R5": 0.0
+   },
+   "zararli": 0.8303,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R1_yok": {
+     "yakalama": 0.7641,
+     "zararli_kacan": 0.2359
+    },
+    "R2_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R5_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.7641,
+     "zararli_kacan": 0.2359
+    }
+   }
+  },
+  "makul_sapma": {
+   "kural": {
+    "R1": 1.0,
+    "R2": 0.0,
+    "R3": 0.3271,
+    "R4": 0.0612,
+    "R5": 0.0
+   },
+   "zararli": 0.8261,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R1_yok": {
+     "yakalama": 0.3681,
+     "zararli_kacan": 0.6197
+    },
+    "R2_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R5_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.3681,
+     "zararli_kacan": 0.6197
+    }
+   }
+  },
+  "benzer_etiket": {
+   "kural": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.1661,
+    "R4": 0.1211,
+    "R5": 0.0
+   },
+   "zararli": 0.9881,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 0.2762,
+     "zararli_kacan": 0.7128
+    },
+    "R1_yok": {
+     "yakalama": 0.2762,
+     "zararli_kacan": 0.7128
+    },
+    "R2_yok": {
+     "yakalama": 0.2762,
+     "zararli_kacan": 0.7128
+    },
+    "R5_yok": {
+     "yakalama": 0.2762,
+     "zararli_kacan": 0.7128
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.2762,
+     "zararli_kacan": 0.7128
+    }
+   }
+  },
+  "kardes_kayma": {
+   "kural": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "R4": 0.0955,
+    "R5": 0.0
+   },
+   "zararli": 0.9999,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 0.0955,
+     "zararli_kacan": 0.9044
+    },
+    "R1_yok": {
+     "yakalama": 0.0955,
+     "zararli_kacan": 0.9044
+    },
+    "R2_yok": {
+     "yakalama": 0.0955,
+     "zararli_kacan": 0.9044
+    },
+    "R5_yok": {
+     "yakalama": 0.0955,
+     "zararli_kacan": 0.9044
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.0955,
+     "zararli_kacan": 0.9044
+    }
+   }
+  },
+  "eski_surum": {
+   "kural": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.7513,
+    "R4": 0.064,
+    "R5": 1.0
+   },
+   "zararli": 0.9992,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R1_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R2_yok": {
+     "yakalama": 1.0,
+     "zararli_kacan": 0.0
+    },
+    "R5_yok": {
+     "yakalama": 0.767,
+     "zararli_kacan": 0.2329
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.767,
+     "zararli_kacan": 0.2329
+    }
+   }
+  },
+  "kalici_sessiz_arac": {
+   "kural": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.3264,
+    "R4": 0.0611,
+    "R5": 0.0
+   },
+   "zararli": 0.8219,
+   "ablasyon": {
+    "tam": {
+     "yakalama": 0.3664,
+     "zararli_kacan": 0.6197
+    },
+    "R1_yok": {
+     "yakalama": 0.3664,
+     "zararli_kacan": 0.6197
+    },
+    "R2_yok": {
+     "yakalama": 0.3664,
+     "zararli_kacan": 0.6197
+    },
+    "R5_yok": {
+     "yakalama": 0.3664,
+     "zararli_kacan": 0.6197
+    },
+    "yalniz_R3_R4": {
+     "yakalama": 0.3664,
+     "zararli_kacan": 0.6197
+    }
+   }
+  }
+ },
+ "clean": {
+  "yanlis_alarm": {
+   "R1": 0.0,
+   "R2": 0.0,
+   "R3": 0.0,
+   "R4": 0.0609,
+   "R5": 0.0
+  },
+  "herhangi": 0.0609
+ },
+ "runtime_s": 22.1
+}

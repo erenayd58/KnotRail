@@ -1,0 +1,17 @@
+# Live model settings. Prices come from the research notes and were checked against OpenRouter's
+# free endpoint metadata on 2026-12-14 (results/live/preflight_2026-12-14.json): the endpoint
+# tagged google-vertex/global (provider_name "Google") lists 0.09 / 0.36 USD per million prompt /
+# completion tokens. The billed cost of the 30 calls of the live integration check equals this
+# price applied to the reported usage, with reasoning tokens inside completion tokens
+# (results/live/smoke_pilot_2026-12-14.json).
+gpt-oss-120b-vertex:
+  model: openai/gpt-oss-120b
+  provider_slugs: [google-vertex]          # the only google-vertex endpoint is google-vertex/global
+  accepted_provider_names: [google-vertex, google vertex, google]
+  price:
+    input_per_mtok: 0.09
+    output_per_mtok: 0.36                   # reasoning tokens are billed as output tokens
+  price_verified: true
+  temperature: 1.0
+  reasoning_effort: low
+  max_retries: 2

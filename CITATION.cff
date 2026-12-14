@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use KnotRail in research, please cite it as below."
+title: "KnotRail: Reliable Agents. Recoverable Execution."
+abstract: >-
+  A research harness for long-horizon LLM agents with an event-sourced state store,
+  structural provenance and dependency-aware invalidation, fault injection, programmatic
+  verification, recovery control, checkpoint/resume, cost accounting, and an exact
+  finite-horizon testbed for adaptive retry/diversify/verify/stop policies.
+type: software
+authors:
+  - family-names: Aydemir
+    given-names: Eren
+    affiliation: "Yildiz Technical University"
+license: Apache-2.0
+version: 0.1.0
+date-released: "2026-12-14"
+keywords:
+  - LLM agents
+  - agent harness
+  - error recovery
+  - fault injection
+  - provenance
+  - POMDP

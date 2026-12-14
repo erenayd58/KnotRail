@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KnotRail</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+<script>
+  // apply a stored theme before first paint
+  try { const t = localStorage.getItem("knotrail-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="appbar">
+  <a class="brand" href="#/overview" aria-label="KnotRail overview">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h26M3 21h26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="11" cy="11" r="3.6" fill="var(--paper)" stroke="currentColor" stroke-width="2.2"/><circle cx="21" cy="21" r="3.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="2.2"/><path d="M11 14.6 21 17.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span class="name">KnotRail</span>
+  </a>
+  <nav class="workspaces" aria-label="Workspaces">
+    <a href="#/overview" data-ws="overview">Overview</a>
+    <a href="#/playground" data-ws="playground">Playground</a>
+    <a href="#/executions" data-ws="executions">Executions</a>
+    <a href="#/experiments" data-ws="experiments">Experiments</a>
+    <a href="#/research" data-ws="research">Research</a>
+  </nav>
+  <div class="appbar-actions">
+    <button class="btn ghost" id="evidence-btn" aria-haspopup="dialog" title="What the evidence labels mean">Evidence kinds</button>
+    <button class="btn ghost icon" id="theme-btn" title="Switch light / dark theme" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3a7 7 0 1 0 0 14V3z" fill="currentColor"/><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <button class="btn primary" id="tour-btn">Guided demo</button>
+  </div>
+</header>
+<main id="main" tabindex="-1"><div class="loading">Loading…</div></main>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="evidence-dialog" aria-labelledby="evidence-title">
+  <h2 id="evidence-title">Evidence kinds</h2>
+  <p class="muted">Every number in KnotRail carries the kind of evidence it comes from. Kinds are never mixed in one comparison.</p>
+  <div id="evidence-list"></div>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<aside class="tour" id="tour" hidden aria-live="polite"></aside>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

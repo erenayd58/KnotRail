@@ -1,0 +1,93 @@
+{
+ "kind": "free metadata request (GET /api/v1/models/openai/gpt-oss-120b/endpoints); no completion call, no cost",
+ "fetched": "2026-12-14",
+ "model": {
+  "id": "openai/gpt-oss-120b",
+  "name": "OpenAI: gpt-oss-120b",
+  "created": 1754414231
+ },
+ "pinned_endpoint": {
+  "name": "Google | openai/gpt-oss-120b",
+  "model_id": "openai/gpt-oss-120b",
+  "model_name": "OpenAI: gpt-oss-120b",
+  "context_length": 131072,
+  "pricing": {
+   "prompt": "0.00000009",
+   "completion": "0.00000036",
+   "discount": 0
+  },
+  "provider_name": "Google",
+  "tag": "google-vertex/global",
+  "service_tier": null,
+  "quantization": "unknown",
+  "max_completion_tokens": 117964,
+  "max_prompt_tokens": null,
+  "supported_parameters": [
+   "reasoning",
+   "include_reasoning",
+   "structured_outputs",
+   "response_format",
+   "max_tokens",
+   "temperature",
+   "top_p",
+   "seed",
+   "repetition_penalty",
+   "top_k",
+   "reasoning_effort"
+  ],
+  "supports_tool_choice": {
+   "none": true,
+   "auto": true,
+   "required": true,
+   "function": true
+  },
+  "status": 0,
+  "uptime_last_30m": 100,
+  "uptime_last_5m": 100,
+  "uptime_last_1d": 100,
+  "supports_implicit_caching": false,
+  "native_tools": {},
+  "supports_voice_cloning": false,
+  "supports_multiple_audio_references": false,
+  "supports_image_reference": false,
+  "supports_diarization": false,
+  "latency_last_30m": null,
+  "throughput_last_30m": null
+ },
+ "endpoint_count": 20,
+ "endpoint_tags": [
+  "akashml/fp4",
+  "amazon-bedrock",
+  "amazon-bedrock/eu-west-1",
+  "baseten/fp4",
+  "baseten/fp4/us",
+  "cerebras/fp16",
+  "coreweave/fp4",
+  "crusoe/bf16",
+  "deepinfra/bf16",
+  "digitalocean",
+  "google-vertex/global",
+  "groq",
+  "near-ai/fp4",
+  "nebius/fp4",
+  "parasail/fast",
+  "parasail/fp4",
+  "primeintellect/fp4",
+  "sambanova",
+  "siliconflow/fp8",
+  "together"
+ ],
+ "derived": {
+  "input_usd_per_mtok": 0.09,
+  "output_usd_per_mtok": 0.36,
+  "matches_configs_models_yaml": true,
+  "reasoning_billing": "not stated by the endpoint metadata; OpenRouter bills reasoning tokens as completion tokens (to be confirmed from usage of a billed call)",
+  "two_item_v2_worst_case_usd": 0.04833,
+  "two_item_v2_worst_case_calls": 86,
+  "approved_cap_usd": 0.05
+ },
+ "paid_trial": {
+  "status": "NOT RUN",
+  "reason": "no OPENROUTER_API_KEY in the process environment, the user environment or a .env file on 2026-12-14"
+ }
+}
